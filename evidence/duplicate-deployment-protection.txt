@@ -1,0 +1,13 @@
+evpn-host-20-3
+evpn-host-10-3
+evpn-host-20-2
+evpn-host-10-2
+evpn-host-20-1
+evpn-host-10-1
+clab-evpn-fabric-spine2
+clab-evpn-fabric-leaf1
+clab-evpn-fabric-leaf2
+clab-evpn-fabric-leaf3
+clab-evpn-fabric-spine1
+Existing EVPN lab detected.
+Deployment stopped to protect existing lab.

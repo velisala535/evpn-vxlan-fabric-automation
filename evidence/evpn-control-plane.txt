@@ -1,0 +1,200 @@
+=== spine1 EVPN SUMMARY ===
+BGP router identifier 10.255.2.1, local AS number 65000 VRF default vrf-id 0
+BGP table version 0
+RIB entries 0, using 0 bytes of memory
+Peers 3, using 69 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.200.1.2      4      65101        33        34        0    0    0 00:01:18            0        0 N/A
+10.200.2.2      4      65102        35        35        0    0    0 00:01:18            0        0 N/A
+10.200.3.2      4      65103        31        35        0    0    0 00:01:18            0        0 N/A
+
+Total number of neighbors 3
+=== EVPN ROUTE MAP ===
+ZEBRA:
+route-map: EVPN-PERMIT Invoked: 0 (0 milliseconds total) Optimization: enabled Processed Change: false
+ permit, sequence 10 Invoked 0 (0 milliseconds total)
+  Match clauses:
+  Set clauses:
+  Call clause:
+  Action:
+    Exit routemap
+BGP:
+route-map: EVPN-PERMIT Invoked: 0 (0 milliseconds total) Optimization: enabled Processed Change: false
+ permit, sequence 10 Invoked 0 (0 milliseconds total)
+  Match clauses:
+  Set clauses:
+  Call clause:
+  Action:
+    Exit routemap
+=== spine2 EVPN SUMMARY ===
+BGP router identifier 10.255.2.2, local AS number 65000 VRF default vrf-id 0
+BGP table version 0
+RIB entries 0, using 0 bytes of memory
+Peers 3, using 69 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.200.4.2      4      65101        34        34        0    0    0 00:01:18            0        0 N/A
+10.200.5.2      4      65102        38        38        0    0    0 00:01:18            0        0 N/A
+10.200.6.2      4      65103        32        38        0    0    0 00:01:18            0        0 N/A
+
+Total number of neighbors 3
+=== EVPN ROUTE MAP ===
+ZEBRA:
+route-map: EVPN-PERMIT Invoked: 0 (0 milliseconds total) Optimization: enabled Processed Change: false
+ permit, sequence 10 Invoked 0 (0 milliseconds total)
+  Match clauses:
+  Set clauses:
+  Call clause:
+  Action:
+    Exit routemap
+BGP:
+route-map: EVPN-PERMIT Invoked: 0 (0 milliseconds total) Optimization: enabled Processed Change: false
+ permit, sequence 10 Invoked 0 (0 milliseconds total)
+  Match clauses:
+  Set clauses:
+  Call clause:
+  Action:
+    Exit routemap
+=== leaf1 EVPN SUMMARY ===
+BGP router identifier 10.255.2.11, local AS number 65101 VRF default vrf-id 0
+BGP table version 0
+RIB entries 0, using 0 bytes of memory
+Peers 2, using 46 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.200.1.1      4      65000        34        34        0    0    0 00:01:18            0        0 N/A
+10.200.4.1      4      65000        34        35        0    0    0 00:01:18            0        0 N/A
+
+Total number of neighbors 2
+=== EVPN ROUTE MAP ===
+ZEBRA:
+route-map: EVPN-PERMIT Invoked: 0 (0 milliseconds total) Optimization: enabled Processed Change: false
+ permit, sequence 10 Invoked 0 (0 milliseconds total)
+  Match clauses:
+  Set clauses:
+  Call clause:
+  Action:
+    Exit routemap
+BGP:
+route-map: EVPN-PERMIT Invoked: 0 (0 milliseconds total) Optimization: enabled Processed Change: false
+ permit, sequence 10 Invoked 0 (0 milliseconds total)
+  Match clauses:
+  Set clauses:
+  Call clause:
+  Action:
+    Exit routemap
+=== leaf2 EVPN SUMMARY ===
+BGP router identifier 10.255.2.12, local AS number 65102 VRF default vrf-id 0
+BGP table version 0
+RIB entries 0, using 0 bytes of memory
+Peers 2, using 46 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.200.2.1      4      65000        35        36        0    0    0 00:01:18            0        0 N/A
+10.200.5.1      4      65000        38        39        0    0    0 00:01:18            0        0 N/A
+
+Total number of neighbors 2
+=== EVPN ROUTE MAP ===
+ZEBRA:
+route-map: EVPN-PERMIT Invoked: 0 (0 milliseconds total) Optimization: enabled Processed Change: false
+ permit, sequence 10 Invoked 0 (0 milliseconds total)
+  Match clauses:
+  Set clauses:
+  Call clause:
+  Action:
+    Exit routemap
+BGP:
+route-map: EVPN-PERMIT Invoked: 0 (0 milliseconds total) Optimization: enabled Processed Change: false
+ permit, sequence 10 Invoked 0 (0 milliseconds total)
+  Match clauses:
+  Set clauses:
+  Call clause:
+  Action:
+    Exit routemap
+=== leaf3 EVPN SUMMARY ===
+BGP router identifier 10.255.2.13, local AS number 65103 VRF default vrf-id 0
+BGP table version 0
+RIB entries 0, using 0 bytes of memory
+Peers 2, using 46 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.200.3.1      4      65000        35        32        0    0    0 00:01:18            0        0 N/A
+10.200.6.1      4      65000        38        33        0    0    0 00:01:18            0        0 N/A
+
+Total number of neighbors 2
+=== EVPN ROUTE MAP ===
+ZEBRA:
+route-map: EVPN-PERMIT Invoked: 0 (0 milliseconds total) Optimization: enabled Processed Change: false
+ permit, sequence 10 Invoked 0 (0 milliseconds total)
+  Match clauses:
+  Set clauses:
+  Call clause:
+  Action:
+    Exit routemap
+BGP:
+route-map: EVPN-PERMIT Invoked: 0 (0 milliseconds total) Optimization: enabled Processed Change: false
+ permit, sequence 10 Invoked 0 (0 milliseconds total)
+  Match clauses:
+  Set clauses:
+  Call clause:
+  Action:
+    Exit routemap
+=== LEAF1 RUNNING CONFIGURATION ===
+Building configuration...
+
+Current configuration:
+!
+frr version 10.7.1_git
+frr defaults traditional
+hostname leaf1
+domainname localdomain
+service integrated-vtysh-config
+!
+ip prefix-list UNDERLAY seq 10 permit 10.255.2.0/24 ge 32
+!
+route-map UNDERLAY permit 10
+ match ip address prefix-list UNDERLAY
+exit
+!
+route-map EVPN-PERMIT permit 10
+exit
+!
+interface eth1
+ ip address 10.200.1.2/30
+exit
+!
+interface eth2
+ ip address 10.200.4.2/30
+exit
+!
+interface lo
+ ip address 10.255.2.11/32
+exit
+!
+router bgp 65101
+ bgp router-id 10.255.2.11
+ neighbor 10.200.1.1 remote-as 65000
+ neighbor 10.200.4.1 remote-as 65000
+ !
+ address-family ipv4 unicast
+  network 10.255.2.11/32
+  neighbor 10.200.1.1 route-map UNDERLAY in
+  neighbor 10.200.1.1 route-map UNDERLAY out
+  neighbor 10.200.4.1 route-map UNDERLAY in
+  neighbor 10.200.4.1 route-map UNDERLAY out
+  maximum-paths 2
+ exit-address-family
+ !
+ address-family l2vpn evpn
+  neighbor 10.200.1.1 activate
+  neighbor 10.200.1.1 route-map EVPN-PERMIT in
+  neighbor 10.200.1.1 route-map EVPN-PERMIT out
+  neighbor 10.200.4.1 activate
+  neighbor 10.200.4.1 route-map EVPN-PERMIT in
+  neighbor 10.200.4.1 route-map EVPN-PERMIT out
+  advertise-all-vni
+ exit-address-family
+exit
+!
+end

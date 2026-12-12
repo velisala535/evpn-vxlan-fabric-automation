@@ -1,0 +1,116 @@
+=== EVPN TYPE 2 MAC ROUTES ===
+BGP table version is 22, local router ID is 10.255.2.11
+Status codes:  s suppressed, d damped, h history, u unsorted, * valid, > best, = multipath,
+               i internal, r RIB-failure, S Stale, R Removed
+Origin codes:  i - IGP, e - EGP, ? - incomplete
+EVPN type-1 prefix: [1]:[EthTag]:[ESI]:[IPlen]:[VTEP-IP]:[Frag-id]
+EVPN type-2 prefix: [2]:[EthTag]:[MAClen]:[MAC]:[IPlen]:[IP]
+EVPN type-3 prefix: [3]:[EthTag]:[IPlen]:[OrigIP]
+EVPN type-4 prefix: [4]:[ESI]:[IPlen]:[OrigIP]
+EVPN type-5 prefix: [5]:[EthTag]:[IPlen]:[IP]
+
+   Network          Next Hop            Metric LocPrf Weight Path
+                    Extended Community
+Route Distinguisher: 10.255.2.11:2
+ *>  [2]:[0]:[48]:[2a:90:88:d4:e2:11] RD 10.255.2.11:2
+                    10.255.2.11                        32768 i
+                    ET:8 RT:65000:10010
+ *>  [2]:[0]:[48]:[2a:90:88:d4:e2:11]:[128]:[fe80::2890:88ff:fed4:e211] RD 10.255.2.11:2
+                    10.255.2.11                        32768 i
+                    ET:8 RT:65000:10010
+Route Distinguisher: 10.255.2.11:3
+ *>  [2]:[0]:[48]:[e2:aa:58:d0:8e:7b] RD 10.255.2.11:3
+                    10.255.2.11                        32768 i
+                    ET:8 RT:65000:10020
+ *>  [2]:[0]:[48]:[e2:aa:58:d0:8e:7b]:[128]:[fe80::e0aa:58ff:fed0:8e7b] RD 10.255.2.11:3
+                    10.255.2.11                        32768 i
+                    ET:8 RT:65000:10020
+Route Distinguisher: 10.255.2.12:2
+ *>  [2]:[0]:[48]:[ce:bd:5e:7b:9f:73] RD 10.255.2.12:2
+                    10.255.2.12                            0 65000 65102 i
+                    RT:65000:10010 ET:8
+ *=  [2]:[0]:[48]:[ce:bd:5e:7b:9f:73] RD 10.255.2.12:2
+                    10.255.2.12                            0 65000 65102 i
+                    RT:65000:10010 ET:8
+ *>  [2]:[0]:[48]:[ce:bd:5e:7b:9f:73]:[128]:[fe80::ccbd:5eff:fe7b:9f73] RD 10.255.2.12:2
+                    10.255.2.12                            0 65000 65102 i
+                    RT:65000:10010 ET:8
+ *=  [2]:[0]:[48]:[ce:bd:5e:7b:9f:73]:[128]:[fe80::ccbd:5eff:fe7b:9f73] RD 10.255.2.12:2
+                    10.255.2.12                            0 65000 65102 i
+                    RT:65000:10010 ET:8
+Route Distinguisher: 10.255.2.12:3
+ *>  [2]:[0]:[48]:[06:92:7d:53:c9:c3] RD 10.255.2.12:3
+                    10.255.2.12                            0 65000 65102 i
+                    RT:65000:10020 ET:8
+ *=  [2]:[0]:[48]:[06:92:7d:53:c9:c3] RD 10.255.2.12:3
+                    10.255.2.12                            0 65000 65102 i
+                    RT:65000:10020 ET:8
+ *>  [2]:[0]:[48]:[06:92:7d:53:c9:c3]:[128]:[fe80::492:7dff:fe53:c9c3] RD 10.255.2.12:3
+                    10.255.2.12                            0 65000 65102 i
+                    RT:65000:10020 ET:8
+ *=  [2]:[0]:[48]:[06:92:7d:53:c9:c3]:[128]:[fe80::492:7dff:fe53:c9c3] RD 10.255.2.12:3
+                    10.255.2.12                            0 65000 65102 i
+                    RT:65000:10020 ET:8
+Route Distinguisher: 10.255.2.13:2
+ *>  [2]:[0]:[48]:[22:42:67:86:88:93] RD 10.255.2.13:2
+                    10.255.2.13                            0 65000 65103 i
+                    RT:65000:10010 ET:8
+ *=  [2]:[0]:[48]:[22:42:67:86:88:93] RD 10.255.2.13:2
+                    10.255.2.13                            0 65000 65103 i
+                    RT:65000:10010 ET:8
+ *>  [2]:[0]:[48]:[22:42:67:86:88:93]:[128]:[fe80::2042:67ff:fe86:8893] RD 10.255.2.13:2
+                    10.255.2.13                            0 65000 65103 i
+                    RT:65000:10010 ET:8
+ *=  [2]:[0]:[48]:[22:42:67:86:88:93]:[128]:[fe80::2042:67ff:fe86:8893] RD 10.255.2.13:2
+                    10.255.2.13                            0 65000 65103 i
+                    RT:65000:10010 ET:8
+Route Distinguisher: 10.255.2.13:3
+ *>  [2]:[0]:[48]:[0a:0b:2a:1a:2f:0c] RD 10.255.2.13:3
+                    10.255.2.13                            0 65000 65103 i
+                    RT:65000:10020 ET:8
+ *=  [2]:[0]:[48]:[0a:0b:2a:1a:2f:0c] RD 10.255.2.13:3
+                    10.255.2.13                            0 65000 65103 i
+                    RT:65000:10020 ET:8
+ *>  [2]:[0]:[48]:[0a:0b:2a:1a:2f:0c]:[128]:[fe80::80b:2aff:fe1a:2f0c] RD 10.255.2.13:3
+                    10.255.2.13                            0 65000 65103 i
+                    RT:65000:10020 ET:8
+ *=  [2]:[0]:[48]:[0a:0b:2a:1a:2f:0c]:[128]:[fe80::80b:2aff:fe1a:2f0c] RD 10.255.2.13:3
+                    10.255.2.13                            0 65000 65103 i
+                    RT:65000:10020 ET:8
+
+Displayed 12 prefixes (20 paths) (of requested type)
+=== LEAF1 VNI 10010 MAC TABLE ===
+Number of MACs (local and remote) known for this VNI: 3
+Flags: N=sync-neighs, I=local-inactive, P=peer-active, X=peer-proxy
+MAC               Type   Flags Intf/Remote ES/VTEP                     VLAN  Seq #'s
+2a:90:88:d4:e2:11 local        access10                                      0/0
+22:42:67:86:88:93 remote       10.255.2.13                                   0/0
+ce:bd:5e:7b:9f:73 remote       10.255.2.12                                   0/0
+=== LEAF1 VNI 10020 MAC TABLE ===
+Number of MACs (local and remote) known for this VNI: 3
+Flags: N=sync-neighs, I=local-inactive, P=peer-active, X=peer-proxy
+MAC               Type   Flags Intf/Remote ES/VTEP                     VLAN  Seq #'s
+06:92:7d:53:c9:c3 remote       10.255.2.12                                   0/0
+0a:0b:2a:1a:2f:0c remote       10.255.2.13                                   0/0
+e2:aa:58:d0:8e:7b local        access20                                      0/0
+=== LINUX VXLAN FORWARDING TABLES ===
+22:42:67:86:88:93 vlan 1 extern_learn master br10 
+22:42:67:86:88:93 extern_learn master br10 
+ce:bd:5e:7b:9f:73 vlan 1 extern_learn master br10 
+ce:bd:5e:7b:9f:73 extern_learn master br10 
+ea:1b:80:46:50:77 vlan 1 master br10 permanent
+ea:1b:80:46:50:77 master br10 permanent
+22:42:67:86:88:93 dst 10.255.2.13 self extern_learn 
+ce:bd:5e:7b:9f:73 dst 10.255.2.12 self extern_learn 
+00:00:00:00:00:00 dst 10.255.2.12 self permanent
+00:00:00:00:00:00 dst 10.255.2.13 self permanent
+0a:0b:2a:1a:2f:0c vlan 1 extern_learn master br20 
+0a:0b:2a:1a:2f:0c extern_learn master br20 
+06:92:7d:53:c9:c3 vlan 1 extern_learn master br20 
+06:92:7d:53:c9:c3 extern_learn master br20 
+96:4a:8a:0e:e4:9d vlan 1 master br20 permanent
+96:4a:8a:0e:e4:9d master br20 permanent
+0a:0b:2a:1a:2f:0c dst 10.255.2.13 self extern_learn 
+06:92:7d:53:c9:c3 dst 10.255.2.12 self extern_learn 
+00:00:00:00:00:00 dst 10.255.2.12 self permanent
+00:00:00:00:00:00 dst 10.255.2.13 self permanent

@@ -1,0 +1,31 @@
+name: evpn-fabric
+
+topology:
+  kinds:
+    frr:
+      image: quay.io/frrouting/frr:containerlab-10.7.1
+      daemons:
+        - bgpd
+  nodes:
+    spine1:
+      kind: frr
+      startup-config: configs/spine1.conf
+    spine2:
+      kind: frr
+      startup-config: configs/spine2.conf
+    leaf1:
+      kind: frr
+      startup-config: configs/leaf1.conf
+    leaf2:
+      kind: frr
+      startup-config: configs/leaf2.conf
+    leaf3:
+      kind: frr
+      startup-config: configs/leaf3.conf
+  links:
+    - endpoints: ["spine1:eth1", "leaf1:eth1"]
+    - endpoints: ["spine1:eth2", "leaf2:eth1"]
+    - endpoints: ["spine1:eth3", "leaf3:eth1"]
+    - endpoints: ["spine2:eth1", "leaf1:eth2"]
+    - endpoints: ["spine2:eth2", "leaf2:eth2"]
+    - endpoints: ["spine2:eth3", "leaf3:eth2"]

@@ -1,0 +1,63 @@
+=== LEAF 1 VNI STATUS ===
+VNI        Type VxLAN IF              # MACs   # ARPs   # Remote VTEPs  Tenant VRF      VLAN       BRIDGE                               
+10010      L2   vxlan10               0        0        2               default         1          br10                                 
+10020      L2   vxlan20               0        0        2               default         1          br20                                 
+=== LEAF 2 VNI STATUS ===
+VNI        Type VxLAN IF              # MACs   # ARPs   # Remote VTEPs  Tenant VRF      VLAN       BRIDGE                               
+10010      L2   vxlan10               0        0        2               default         1          br10                                 
+10020      L2   vxlan20               0        0        2               default         1          br20                                 
+=== LEAF 3 VNI STATUS ===
+VNI        Type VxLAN IF              # MACs   # ARPs   # Remote VTEPs  Tenant VRF      VLAN       BRIDGE                               
+10010      L2   vxlan10               0        0        2               default         1          br10                                 
+10020      L2   vxlan20               0        0        2               default         1          br20                                 
+=== EVPN TYPE 3 ROUTES ===
+BGP table version is 2, local router ID is 10.255.2.11
+Status codes:  s suppressed, d damped, h history, u unsorted, * valid, > best, = multipath,
+               i internal, r RIB-failure, S Stale, R Removed
+Origin codes:  i - IGP, e - EGP, ? - incomplete
+EVPN type-1 prefix: [1]:[EthTag]:[ESI]:[IPlen]:[VTEP-IP]:[Frag-id]
+EVPN type-2 prefix: [2]:[EthTag]:[MAClen]:[MAC]:[IPlen]:[IP]
+EVPN type-3 prefix: [3]:[EthTag]:[IPlen]:[OrigIP]
+EVPN type-4 prefix: [4]:[ESI]:[IPlen]:[OrigIP]
+EVPN type-5 prefix: [5]:[EthTag]:[IPlen]:[IP]
+
+   Network          Next Hop            Metric LocPrf Weight Path
+                    Extended Community
+Route Distinguisher: 10.255.2.11:2
+ *>  [3]:[0]:[32]:[10.255.2.11] RD 10.255.2.11:2
+                    10.255.2.11                        32768 i
+                    ET:8 RT:65000:10010
+Route Distinguisher: 10.255.2.11:3
+ *>  [3]:[0]:[32]:[10.255.2.11] RD 10.255.2.11:3
+                    10.255.2.11                        32768 i
+                    ET:8 RT:65000:10020
+Route Distinguisher: 10.255.2.12:2
+ *>  [3]:[0]:[32]:[10.255.2.12] RD 10.255.2.12:2
+                    10.255.2.12                            0 65000 65102 i
+                    RT:65000:10010 ET:8
+ *=  [3]:[0]:[32]:[10.255.2.12] RD 10.255.2.12:2
+                    10.255.2.12                            0 65000 65102 i
+                    RT:65000:10010 ET:8
+Route Distinguisher: 10.255.2.12:3
+ *>  [3]:[0]:[32]:[10.255.2.12] RD 10.255.2.12:3
+                    10.255.2.12                            0 65000 65102 i
+                    RT:65000:10020 ET:8
+ *=  [3]:[0]:[32]:[10.255.2.12] RD 10.255.2.12:3
+                    10.255.2.12                            0 65000 65102 i
+                    RT:65000:10020 ET:8
+Route Distinguisher: 10.255.2.13:2
+ *>  [3]:[0]:[32]:[10.255.2.13] RD 10.255.2.13:2
+                    10.255.2.13                            0 65000 65103 i
+                    RT:65000:10010 ET:8
+ *=  [3]:[0]:[32]:[10.255.2.13] RD 10.255.2.13:2
+                    10.255.2.13                            0 65000 65103 i
+                    RT:65000:10010 ET:8
+Route Distinguisher: 10.255.2.13:3
+ *>  [3]:[0]:[32]:[10.255.2.13] RD 10.255.2.13:3
+                    10.255.2.13                            0 65000 65103 i
+                    RT:65000:10020 ET:8
+ *=  [3]:[0]:[32]:[10.255.2.13] RD 10.255.2.13:3
+                    10.255.2.13                            0 65000 65103 i
+                    RT:65000:10020 ET:8
+
+Displayed 6 prefixes (10 paths) (of requested type)

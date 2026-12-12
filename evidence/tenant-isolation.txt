@@ -1,0 +1,23 @@
+[PASS] evpn-host-10-1 -> 192.168.20.11 isolated
+[PASS] evpn-host-10-1 -> 192.168.20.12 isolated
+[PASS] evpn-host-10-1 -> 192.168.20.13 isolated
+[PASS] evpn-host-10-2 -> 192.168.20.11 isolated
+[PASS] evpn-host-10-2 -> 192.168.20.12 isolated
+[PASS] evpn-host-10-2 -> 192.168.20.13 isolated
+[PASS] evpn-host-10-3 -> 192.168.20.11 isolated
+[PASS] evpn-host-10-3 -> 192.168.20.12 isolated
+[PASS] evpn-host-10-3 -> 192.168.20.13 isolated
+[PASS] evpn-host-20-1 -> 192.168.10.11 isolated
+[PASS] evpn-host-20-1 -> 192.168.10.12 isolated
+[PASS] evpn-host-20-1 -> 192.168.10.13 isolated
+[PASS] evpn-host-20-2 -> 192.168.10.11 isolated
+[PASS] evpn-host-20-2 -> 192.168.10.12 isolated
+[PASS] evpn-host-20-2 -> 192.168.10.13 isolated
+[PASS] evpn-host-20-3 -> 192.168.10.11 isolated
+[PASS] evpn-host-20-3 -> 192.168.10.12 isolated
+[PASS] evpn-host-20-3 -> 192.168.10.13 isolated
+=== TENANT ISOLATION SUMMARY ===
+Total checks: 18
+Passed: 18
+Failed: 0
+Overall: PASS

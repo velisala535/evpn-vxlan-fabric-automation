@@ -1,0 +1,16 @@
+clab-*/
+__pycache__/
+*.pyc
+.coverage
+.coverage.*
+coverage.json
+htmlcov/
+.venv/
+venv/
+.env
+.env.*
+*.pem
+*.key
+ci-results.txt
+*.pcap
+*.pcapng

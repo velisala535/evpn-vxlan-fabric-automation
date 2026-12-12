@@ -1,0 +1,47 @@
+name: EVPN-VXLAN Fabric CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  fabric-validation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.14'
+
+      - name: Install test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements-dev.txt
+
+      - name: Execute quality gate
+        shell: bash
+        run: |
+          set -o pipefail
+          bash quality_gate.sh 2>&1 | tee ci-results.txt
+
+      - name: Upload engineering reports
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: evpn-validation-reports
+          path: |
+            ci-results.txt
+            coverage.json
+            htmlcov/
+          retention-days: 30

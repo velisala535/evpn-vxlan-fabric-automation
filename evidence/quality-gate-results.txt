@@ -1,0 +1,29 @@
+=== EVPN-VXLAN FABRIC QUALITY GATE ===
+test_cli_degraded (test_cli.FabricCLITests.test_cli_degraded) ... ok
+test_cli_healthy (test_cli.FabricCLITests.test_cli_healthy) ... ok
+test_command_execution (test_cli.FabricCLITests.test_command_execution) ... ok
+test_healthy_fabric (test_scenarios.FabricScenarioTests.test_healthy_fabric) ... ok
+test_recovered_fabric (test_scenarios.FabricScenarioTests.test_recovered_fabric) ... ok
+test_spine_failure_detection (test_scenarios.FabricScenarioTests.test_spine_failure_detection) ... ok
+test_degraded_ecmp (test_validate_fabric.FabricParserTests.test_degraded_ecmp) ... ok
+test_empty_bgp_summary (test_validate_fabric.FabricParserTests.test_empty_bgp_summary) ... ok
+test_empty_mac_table (test_validate_fabric.FabricParserTests.test_empty_mac_table) ... ok
+test_established_evpn_peer (test_validate_fabric.FabricParserTests.test_established_evpn_peer) ... ok
+test_healthy_ecmp (test_validate_fabric.FabricParserTests.test_healthy_ecmp) ... ok
+test_ignore_flood_entries (test_validate_fabric.FabricParserTests.test_ignore_flood_entries) ... ok
+test_inactive_evpn_peer (test_validate_fabric.FabricParserTests.test_inactive_evpn_peer) ... ok
+test_missing_route (test_validate_fabric.FabricParserTests.test_missing_route) ... ok
+test_remote_mac_forwarding (test_validate_fabric.FabricParserTests.test_remote_mac_forwarding) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.011s
+
+OK
+Name                            Stmts   Miss Branch BrPart  Cover   Missing
+---------------------------------------------------------------------------
+automation/validate_fabric.py      62      0     26      0   100%
+---------------------------------------------------------------------------
+TOTAL                              62      0     26      0   100%
+Wrote HTML report to htmlcov/index.html
+Wrote JSON report to coverage.json
+=== QUALITY GATE: PASS ===

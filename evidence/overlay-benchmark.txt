@@ -1,0 +1,24 @@
+=== BASELINE FORWARDING ===
+10.255.2.13 nhid 22 proto bgp metric 20 
+	nexthop via 10.200.1.1 dev eth1 weight 1 
+	nexthop via 10.200.4.1 dev eth2 weight 1 
+=== STARTING CONTINUOUS TENANT TRAFFIC ===
+=== LINK FAILURE ===
+=== DEGRADED FORWARDING ===
+10.255.2.13 nhid 22 via 10.200.4.1 dev eth2 proto bgp metric 20 
+=== LINK RESTORATION ===
+=== TENANT A RESULTS ===
+
+--- 192.168.10.13 ping statistics ---
+200 packets transmitted, 199 packets received, 0% packet loss
+round-trip min/avg/max = 0.168/0.236/0.945 ms
+=== TENANT B RESULTS ===
+
+--- 192.168.20.13 ping statistics ---
+200 packets transmitted, 199 packets received, 0% packet loss
+round-trip min/avg/max = 0.171/0.233/0.663 ms
+=== FINAL FORWARDING PATHS ===
+10.255.2.13 nhid 22 proto bgp metric 20 
+	nexthop via 10.200.1.1 dev eth1 weight 1 
+	nexthop via 10.200.4.1 dev eth2 weight 1 
+=== BENCHMARK COMPLETE ===

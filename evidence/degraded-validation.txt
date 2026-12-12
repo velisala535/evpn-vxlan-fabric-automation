@@ -1,0 +1,47 @@
+=== EVPN CONTROL PLANE ===
+[FAIL] spine1 EVPN peer 10.200.1.2
+[FAIL] spine1 EVPN peer 10.200.2.2
+[FAIL] spine1 EVPN peer 10.200.3.2
+[PASS] spine2 EVPN peer 10.200.4.2
+[PASS] spine2 EVPN peer 10.200.5.2
+[PASS] spine2 EVPN peer 10.200.6.2
+[FAIL] leaf1 EVPN peer 10.200.1.1
+[PASS] leaf1 EVPN peer 10.200.4.1
+[FAIL] leaf2 EVPN peer 10.200.2.1
+[PASS] leaf2 EVPN peer 10.200.5.1
+[FAIL] leaf3 EVPN peer 10.200.3.1
+[PASS] leaf3 EVPN peer 10.200.6.1
+=== UNDERLAY ECMP ===
+[FAIL] leaf1 ECMP 10.255.2.12/32
+[FAIL] leaf1 ECMP 10.255.2.13/32
+[FAIL] leaf2 ECMP 10.255.2.11/32
+[FAIL] leaf2 ECMP 10.255.2.13/32
+[FAIL] leaf3 ECMP 10.255.2.11/32
+[FAIL] leaf3 ECMP 10.255.2.12/32
+=== TENANT CONNECTIVITY ===
+[PASS] VNI 10010 host1 -> host2
+[PASS] VNI 10010 host1 -> host3
+[PASS] VNI 10010 host2 -> host1
+[PASS] VNI 10010 host2 -> host3
+[PASS] VNI 10010 host3 -> host1
+[PASS] VNI 10010 host3 -> host2
+[PASS] VNI 10020 host1 -> host2
+[PASS] VNI 10020 host1 -> host3
+[PASS] VNI 10020 host2 -> host1
+[PASS] VNI 10020 host2 -> host3
+[PASS] VNI 10020 host3 -> host1
+[PASS] VNI 10020 host3 -> host2
+=== VXLAN REMOTE MAC FORWARDING ===
+[PASS] leaf1 VNI 10010 remote VTEPs
+[PASS] leaf1 VNI 10020 remote VTEPs
+[PASS] leaf2 VNI 10010 remote VTEPs
+[PASS] leaf2 VNI 10020 remote VTEPs
+[PASS] leaf3 VNI 10010 remote VTEPs
+[PASS] leaf3 VNI 10020 remote VTEPs
+
+=== FABRIC VALIDATION SUMMARY ===
+Total checks: 36
+Passed: 24
+Failed: 12
+Success rate: 66.67%
+Overall: FAIL

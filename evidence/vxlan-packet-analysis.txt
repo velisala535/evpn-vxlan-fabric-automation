@@ -1,0 +1,74 @@
+reading from file evidence/vxlan-traffic.pcap, link-type LINUX_SLL2 (Linux cooked v2), snapshot length 262144
+Warning: interface names might be incorrect
+13:13:36.647320 ?     Out ifindex 111 aa:c1:ab:ac:82:47 ethertype IPv4 (0x0800), length 154: (tos 0x0, ttl 64, id 58345, offset 0, flags [none], proto UDP (17), length 134)
+    10.255.2.11.56944 > 10.255.2.13.4789: [udp sum ok] VXLAN, flags [I] (0x08), vni 10010
+2a:90:88:d4:e2:11 > 22:42:67:86:88:93, ethertype IPv4 (0x0800), length 98: (tos 0x0, ttl 64, id 34593, offset 0, flags [DF], proto ICMP (1), length 84)
+    192.168.10.11 > 192.168.10.13: ICMP echo request, id 43, seq 0, length 64
+13:13:36.647872 ?     In  ifindex 111 aa:c1:ab:91:4b:24 ethertype IPv4 (0x0800), length 154: (tos 0x0, ttl 63, id 7384, offset 0, flags [none], proto UDP (17), length 134)
+    10.255.2.13.56944 > 10.255.2.11.4789: [udp sum ok] VXLAN, flags [I] (0x08), vni 10010
+22:42:67:86:88:93 > 2a:90:88:d4:e2:11, ethertype IPv4 (0x0800), length 98: (tos 0x0, ttl 64, id 56624, offset 0, flags [none], proto ICMP (1), length 84)
+    192.168.10.13 > 192.168.10.11: ICMP echo reply, id 43, seq 0, length 64
+13:13:37.648251 ?     Out ifindex 111 aa:c1:ab:ac:82:47 ethertype IPv4 (0x0800), length 154: (tos 0x0, ttl 64, id 58427, offset 0, flags [none], proto UDP (17), length 134)
+    10.255.2.11.56944 > 10.255.2.13.4789: [udp sum ok] VXLAN, flags [I] (0x08), vni 10010
+2a:90:88:d4:e2:11 > 22:42:67:86:88:93, ethertype IPv4 (0x0800), length 98: (tos 0x0, ttl 64, id 34768, offset 0, flags [DF], proto ICMP (1), length 84)
+    192.168.10.11 > 192.168.10.13: ICMP echo request, id 43, seq 1, length 64
+13:13:37.648324 ?     In  ifindex 111 aa:c1:ab:91:4b:24 ethertype IPv4 (0x0800), length 154: (tos 0x0, ttl 63, id 7438, offset 0, flags [none], proto UDP (17), length 134)
+    10.255.2.13.56944 > 10.255.2.11.4789: [udp sum ok] VXLAN, flags [I] (0x08), vni 10010
+22:42:67:86:88:93 > 2a:90:88:d4:e2:11, ethertype IPv4 (0x0800), length 98: (tos 0x0, ttl 64, id 56690, offset 0, flags [none], proto ICMP (1), length 84)
+    192.168.10.13 > 192.168.10.11: ICMP echo reply, id 43, seq 1, length 64
+13:13:38.648581 ?     Out ifindex 111 aa:c1:ab:ac:82:47 ethertype IPv4 (0x0800), length 154: (tos 0x0, ttl 64, id 58448, offset 0, flags [none], proto UDP (17), length 134)
+    10.255.2.11.56944 > 10.255.2.13.4789: [udp sum ok] VXLAN, flags [I] (0x08), vni 10010
+2a:90:88:d4:e2:11 > 22:42:67:86:88:93, ethertype IPv4 (0x0800), length 98: (tos 0x0, ttl 64, id 34900, offset 0, flags [DF], proto ICMP (1), length 84)
+    192.168.10.11 > 192.168.10.13: ICMP echo request, id 43, seq 2, length 64
+13:13:38.648702 ?     In  ifindex 111 aa:c1:ab:91:4b:24 ethertype IPv4 (0x0800), length 154: (tos 0x0, ttl 63, id 7674, offset 0, flags [none], proto UDP (17), length 134)
+    10.255.2.13.56944 > 10.255.2.11.4789: [udp sum ok] VXLAN, flags [I] (0x08), vni 10010
+22:42:67:86:88:93 > 2a:90:88:d4:e2:11, ethertype IPv4 (0x0800), length 98: (tos 0x0, ttl 64, id 56761, offset 0, flags [none], proto ICMP (1), length 84)
+    192.168.10.13 > 192.168.10.11: ICMP echo reply, id 43, seq 2, length 64
+13:13:38.770648 ?     Out ifindex 111 aa:c1:ab:ac:82:47 ethertype IPv4 (0x0800), length 154: (tos 0x0, ttl 64, id 58465, offset 0, flags [none], proto UDP (17), length 134)
+    10.255.2.11.52055 > 10.255.2.13.4789: [udp sum ok] VXLAN, flags [I] (0x08), vni 10020
+e2:aa:58:d0:8e:7b > 0a:0b:2a:1a:2f:0c, ethertype IPv4 (0x0800), length 98: (tos 0x0, ttl 64, id 55935, offset 0, flags [DF], proto ICMP (1), length 84)
+    192.168.20.11 > 192.168.20.13: ICMP echo request, id 37, seq 0, length 64
+13:13:38.770810 ?     In  ifindex 111 aa:c1:ab:91:4b:24 ethertype IPv4 (0x0800), length 154: (tos 0x0, ttl 63, id 7686, offset 0, flags [none], proto UDP (17), length 134)
+    10.255.2.13.52055 > 10.255.2.11.4789: [udp sum ok] VXLAN, flags [I] (0x08), vni 10020
+0a:0b:2a:1a:2f:0c > e2:aa:58:d0:8e:7b, ethertype IPv4 (0x0800), length 98: (tos 0x0, ttl 64, id 11812, offset 0, flags [none], proto ICMP (1), length 84)
+    192.168.20.13 > 192.168.20.11: ICMP echo reply, id 37, seq 0, length 64
+13:13:39.771136 ?     Out ifindex 111 aa:c1:ab:ac:82:47 ethertype IPv4 (0x0800), length 154: (tos 0x0, ttl 64, id 58520, offset 0, flags [none], proto UDP (17), length 134)
+    10.255.2.11.52055 > 10.255.2.13.4789: [udp sum ok] VXLAN, flags [I] (0x08), vni 10020
+e2:aa:58:d0:8e:7b > 0a:0b:2a:1a:2f:0c, ethertype IPv4 (0x0800), length 98: (tos 0x0, ttl 64, id 56031, offset 0, flags [DF], proto ICMP (1), length 84)
+    192.168.20.11 > 192.168.20.13: ICMP echo request, id 37, seq 1, length 64
+13:13:39.771241 ?     In  ifindex 111 aa:c1:ab:91:4b:24 ethertype IPv4 (0x0800), length 154: (tos 0x0, ttl 63, id 7767, offset 0, flags [none], proto UDP (17), length 134)
+    10.255.2.13.52055 > 10.255.2.11.4789: [udp sum ok] VXLAN, flags [I] (0x08), vni 10020
+0a:0b:2a:1a:2f:0c > e2:aa:58:d0:8e:7b, ethertype IPv4 (0x0800), length 98: (tos 0x0, ttl 64, id 11887, offset 0, flags [none], proto ICMP (1), length 84)
+    192.168.20.13 > 192.168.20.11: ICMP echo reply, id 37, seq 1, length 64
+13:13:40.771618 ?     Out ifindex 111 aa:c1:ab:ac:82:47 ethertype IPv4 (0x0800), length 154: (tos 0x0, ttl 64, id 58641, offset 0, flags [none], proto UDP (17), length 134)
+    10.255.2.11.52055 > 10.255.2.13.4789: [udp sum ok] VXLAN, flags [I] (0x08), vni 10020
+e2:aa:58:d0:8e:7b > 0a:0b:2a:1a:2f:0c, ethertype IPv4 (0x0800), length 98: (tos 0x0, ttl 64, id 56090, offset 0, flags [DF], proto ICMP (1), length 84)
+    192.168.20.11 > 192.168.20.13: ICMP echo request, id 37, seq 2, length 64
+13:13:40.771701 ?     In  ifindex 111 aa:c1:ab:91:4b:24 ethertype IPv4 (0x0800), length 154: (tos 0x0, ttl 63, id 7956, offset 0, flags [none], proto UDP (17), length 134)
+    10.255.2.13.52055 > 10.255.2.11.4789: [udp sum ok] VXLAN, flags [I] (0x08), vni 10020
+0a:0b:2a:1a:2f:0c > e2:aa:58:d0:8e:7b, ethertype IPv4 (0x0800), length 98: (tos 0x0, ttl 64, id 11995, offset 0, flags [none], proto ICMP (1), length 84)
+    192.168.20.13 > 192.168.20.11: ICMP echo reply, id 37, seq 2, length 64
+13:13:41.692314 ?     Out ifindex 111 aa:c1:ab:ac:82:47 ethertype IPv4 (0x0800), length 98: (tos 0x0, ttl 64, id 58646, offset 0, flags [none], proto UDP (17), length 78)
+    10.255.2.11.53922 > 10.255.2.13.4789: [udp sum ok] VXLAN, flags [I] (0x08), vni 10010
+2a:90:88:d4:e2:11 > 22:42:67:86:88:93, ethertype ARP (0x0806), length 42: Ethernet (len 6), IPv4 (len 4), Request who-has 192.168.10.13 tell 192.168.10.11, length 28
+13:13:41.692351 ?     In  ifindex 111 aa:c1:ab:91:4b:24 ethertype IPv4 (0x0800), length 98: (tos 0x0, ttl 63, id 8142, offset 0, flags [none], proto UDP (17), length 78)
+    10.255.2.13.53922 > 10.255.2.11.4789: [udp sum ok] VXLAN, flags [I] (0x08), vni 10010
+22:42:67:86:88:93 > 2a:90:88:d4:e2:11, ethertype ARP (0x0806), length 42: Ethernet (len 6), IPv4 (len 4), Request who-has 192.168.10.11 tell 192.168.10.13, length 28
+13:13:41.692473 ?     Out ifindex 111 aa:c1:ab:ac:82:47 ethertype IPv4 (0x0800), length 98: (tos 0x0, ttl 64, id 58647, offset 0, flags [none], proto UDP (17), length 78)
+    10.255.2.11.53922 > 10.255.2.13.4789: [udp sum ok] VXLAN, flags [I] (0x08), vni 10010
+2a:90:88:d4:e2:11 > 22:42:67:86:88:93, ethertype ARP (0x0806), length 42: Ethernet (len 6), IPv4 (len 4), Reply 192.168.10.11 is-at 2a:90:88:d4:e2:11, length 28
+13:13:41.692491 ?     In  ifindex 111 aa:c1:ab:91:4b:24 ethertype IPv4 (0x0800), length 98: (tos 0x0, ttl 63, id 8143, offset 0, flags [none], proto UDP (17), length 78)
+    10.255.2.13.53922 > 10.255.2.11.4789: [udp sum ok] VXLAN, flags [I] (0x08), vni 10010
+22:42:67:86:88:93 > 2a:90:88:d4:e2:11, ethertype ARP (0x0806), length 42: Ethernet (len 6), IPv4 (len 4), Reply 192.168.10.13 is-at 22:42:67:86:88:93, length 28
+13:13:43.996174 ?     Out ifindex 111 aa:c1:ab:ac:82:47 ethertype IPv4 (0x0800), length 98: (tos 0x0, ttl 64, id 59084, offset 0, flags [none], proto UDP (17), length 78)
+    10.255.2.11.53922 > 10.255.2.13.4789: [udp sum ok] VXLAN, flags [I] (0x08), vni 10020
+e2:aa:58:d0:8e:7b > 0a:0b:2a:1a:2f:0c, ethertype ARP (0x0806), length 42: Ethernet (len 6), IPv4 (len 4), Request who-has 192.168.20.13 tell 192.168.20.11, length 28
+13:13:43.996205 ?     In  ifindex 111 aa:c1:ab:91:4b:24 ethertype IPv4 (0x0800), length 98: (tos 0x0, ttl 63, id 8451, offset 0, flags [none], proto UDP (17), length 78)
+    10.255.2.13.53922 > 10.255.2.11.4789: [udp sum ok] VXLAN, flags [I] (0x08), vni 10020
+0a:0b:2a:1a:2f:0c > e2:aa:58:d0:8e:7b, ethertype ARP (0x0806), length 42: Ethernet (len 6), IPv4 (len 4), Request who-has 192.168.20.11 tell 192.168.20.13, length 28
+13:13:43.996284 ?     Out ifindex 111 aa:c1:ab:ac:82:47 ethertype IPv4 (0x0800), length 98: (tos 0x0, ttl 64, id 59085, offset 0, flags [none], proto UDP (17), length 78)
+    10.255.2.11.53922 > 10.255.2.13.4789: [udp sum ok] VXLAN, flags [I] (0x08), vni 10020
+e2:aa:58:d0:8e:7b > 0a:0b:2a:1a:2f:0c, ethertype ARP (0x0806), length 42: Ethernet (len 6), IPv4 (len 4), Reply 192.168.20.11 is-at e2:aa:58:d0:8e:7b, length 28
+13:13:43.996307 ?     In  ifindex 111 aa:c1:ab:91:4b:24 ethertype IPv4 (0x0800), length 98: (tos 0x0, ttl 63, id 8452, offset 0, flags [none], proto UDP (17), length 78)
+    10.255.2.13.53922 > 10.255.2.11.4789: [udp sum ok] VXLAN, flags [I] (0x08), vni 10020
+0a:0b:2a:1a:2f:0c > e2:aa:58:d0:8e:7b, ethertype ARP (0x0806), length 42: Ethernet (len 6), IPv4 (len 4), Reply 192.168.20.13 is-at 0a:0b:2a:1a:2f:0c, length 28

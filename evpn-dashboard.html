@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EVPN-VXLAN Fabric Assurance</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    background: #0f172a;
+    color: #e2e8f0;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 32px;
+}
+main { max-width: 1250px; margin: auto; }
+h1 { font-size: 36px; margin-bottom: 8px; }
+h2 { margin-top: 32px; }
+p { color: #94a3b8; line-height: 1.6; }
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 16px;
+}
+.tile, .scenario {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 14px;
+    padding: 22px;
+}
+.tile span { color: #94a3b8; display: block; }
+.tile strong {
+    display: block;
+    font-size: 30px;
+    color: #4ade80;
+    margin-top: 12px;
+}
+.scenario { margin-bottom: 14px; }
+.heading {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+.track {
+    background: #ef4444;
+    height: 13px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.passed { background: #22c55e; height: 100%; }
+footer {
+    border-top: 1px solid #334155;
+    margin-top: 32px;
+    padding-top: 20px;
+}
+</style>
+</head>
+<body>
+<main>
+<p>NETWORK ENGINEERING PORTFOLIO</p>
+<h1>EVPN-VXLAN Fabric Assurance</h1>
+<p>MP-BGP EVPN | VXLAN | ECMP | Python | NetDevOps</p>
+
+<h2>Engineering performance metrics</h2>
+<div class="grid"><div class="tile"><span>Virtual infrastructure</span><strong>11 nodes</strong></div><div class="tile"><span>VXLAN segments</span><strong>2 VNIs</strong></div><div class="tile"><span>Fabric validation</span><strong>36/36</strong></div><div class="tile"><span>Tenant isolation</span><strong>18/18</strong></div><div class="tile"><span>Path withdrawal</span><strong>104.88 ms</strong></div><div class="tile"><span>ECMP restoration</span><strong>117.23 ms</strong></div><div class="tile"><span>Packet delivery</span><strong>99.5%</strong></div><div class="tile"><span>Packet loss</span><strong>0.5%</strong></div><div class="tile"><span>Software tests</span><strong>15/15</strong></div><div class="tile"><span>Validator coverage</span><strong>100%</strong></div><div class="tile"><span>Captured telemetry</span><strong>87</strong></div><div class="tile"><span>Packet count</span><strong>398/400</strong></div></div>
+
+<h2>Network regression lifecycle</h2>
+
+    <div class="scenario">
+      <div class="heading">
+        <b>Healthy baseline</b>
+        <span>36/36</span>
+      </div>
+      <div class="track">
+        <div class="passed" style="width:100.0%"></div>
+      </div>
+    </div>
+    
+    <div class="scenario">
+      <div class="heading">
+        <b>Spine isolation</b>
+        <span>24/36</span>
+      </div>
+      <div class="track">
+        <div class="passed" style="width:66.66666666666666%"></div>
+      </div>
+    </div>
+    
+    <div class="scenario">
+      <div class="heading">
+        <b>Network recovery</b>
+        <span>36/36</span>
+      </div>
+      <div class="track">
+        <div class="passed" style="width:100.0%"></div>
+      </div>
+    </div>
+    
+    <div class="scenario">
+      <div class="heading">
+        <b>Fresh deployment</b>
+        <span>36/36</span>
+      </div>
+      <div class="track">
+        <div class="passed" style="width:100.0%"></div>
+      </div>
+    </div>
+    
+
+<p>Spine isolation intentionally removes redundancy.
+Expected validation failures demonstrate fault detection.</p>
+
+<footer>
+<b>Jayanth Velisala</b>
+<p>Independent virtual data center engineering project.</p>
+<p>Snapshot dashboard generated from captured laboratory evidence.
+Infrastructure counts describe the configured topology.
+Convergence timings are individual forwarding-table observations,
+not production SLA measurements.
+Coverage applies only to the Python fabric validator.</p>
+</footer>
+</main>
+</body>
+</html>

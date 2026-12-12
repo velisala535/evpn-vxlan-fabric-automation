@@ -1,0 +1,93 @@
+=== HEALTHY FORWARDING PATHS ===
+10.255.2.13 nhid 22 proto bgp metric 20 
+	nexthop via 10.200.1.1 dev eth1 weight 1 
+	nexthop via 10.200.4.1 dev eth2 weight 1 
+=== BASELINE CONNECTIVITY ===
+=== VNI 10010 ===
+PING 192.168.10.13 (192.168.10.13): 56 data bytes
+64 bytes from 192.168.10.13: seq=0 ttl=64 time=0.735 ms
+64 bytes from 192.168.10.13: seq=1 ttl=64 time=0.162 ms
+64 bytes from 192.168.10.13: seq=2 ttl=64 time=0.219 ms
+64 bytes from 192.168.10.13: seq=3 ttl=64 time=0.213 ms
+64 bytes from 192.168.10.13: seq=4 ttl=64 time=0.213 ms
+
+--- 192.168.10.13 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.162/0.308/0.735 ms
+=== VNI 10020 ===
+PING 192.168.20.13 (192.168.20.13): 56 data bytes
+64 bytes from 192.168.20.13: seq=0 ttl=64 time=0.371 ms
+64 bytes from 192.168.20.13: seq=1 ttl=64 time=0.216 ms
+64 bytes from 192.168.20.13: seq=2 ttl=64 time=0.252 ms
+64 bytes from 192.168.20.13: seq=3 ttl=64 time=0.213 ms
+64 bytes from 192.168.20.13: seq=4 ttl=64 time=0.210 ms
+
+--- 192.168.20.13 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.210/0.252/0.371 ms
+=== DISABLING SPINE1 UPLINK ===
+=== SURVIVING FORWARDING PATH ===
+10.255.2.13 nhid 22 via 10.200.4.1 dev eth2 proto bgp metric 20 
+=== EVPN SESSION STATUS ===
+BGP router identifier 10.255.2.11, local AS number 65101 VRF default vrf-id 0
+BGP table version 0
+RIB entries 6, using 960 bytes of memory
+Peers 2, using 46 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.200.1.1      4      65000       261       266        0    0    0 00:00:10       Active        0 N/A
+10.200.4.1      4      65000       261       268       29    0    0 02:26:17            8       14 N/A
+
+Total number of neighbors 2
+=== DEGRADED OVERLAY CONNECTIVITY ===
+=== VNI 10010 ===
+PING 192.168.10.13 (192.168.10.13): 56 data bytes
+64 bytes from 192.168.10.13: seq=0 ttl=64 time=0.503 ms
+64 bytes from 192.168.10.13: seq=1 ttl=64 time=0.208 ms
+64 bytes from 192.168.10.13: seq=2 ttl=64 time=0.206 ms
+64 bytes from 192.168.10.13: seq=3 ttl=64 time=0.208 ms
+64 bytes from 192.168.10.13: seq=4 ttl=64 time=0.292 ms
+
+--- 192.168.10.13 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.206/0.283/0.503 ms
+=== VNI 10020 ===
+PING 192.168.20.13 (192.168.20.13): 56 data bytes
+64 bytes from 192.168.20.13: seq=0 ttl=64 time=1.266 ms
+64 bytes from 192.168.20.13: seq=1 ttl=64 time=0.207 ms
+64 bytes from 192.168.20.13: seq=2 ttl=64 time=0.249 ms
+64 bytes from 192.168.20.13: seq=3 ttl=64 time=0.211 ms
+64 bytes from 192.168.20.13: seq=4 ttl=64 time=0.217 ms
+
+--- 192.168.20.13 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.207/0.430/1.266 ms
+=== RESTORING SPINE1 UPLINK ===
+=== RECOVERED FORWARDING PATHS ===
+10.255.2.13 nhid 22 proto bgp metric 20 
+	nexthop via 10.200.1.1 dev eth1 weight 1 
+	nexthop via 10.200.4.1 dev eth2 weight 1 
+=== RECOVERED OVERLAY CONNECTIVITY ===
+=== VNI 10010 ===
+PING 192.168.10.13 (192.168.10.13): 56 data bytes
+64 bytes from 192.168.10.13: seq=0 ttl=64 time=0.288 ms
+64 bytes from 192.168.10.13: seq=1 ttl=64 time=0.447 ms
+64 bytes from 192.168.10.13: seq=2 ttl=64 time=0.307 ms
+64 bytes from 192.168.10.13: seq=3 ttl=64 time=0.211 ms
+64 bytes from 192.168.10.13: seq=4 ttl=64 time=0.217 ms
+
+--- 192.168.10.13 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.211/0.294/0.447 ms
+=== VNI 10020 ===
+PING 192.168.20.13 (192.168.20.13): 56 data bytes
+64 bytes from 192.168.20.13: seq=0 ttl=64 time=0.323 ms
+64 bytes from 192.168.20.13: seq=1 ttl=64 time=0.291 ms
+64 bytes from 192.168.20.13: seq=2 ttl=64 time=0.214 ms
+64 bytes from 192.168.20.13: seq=3 ttl=64 time=0.225 ms
+64 bytes from 192.168.20.13: seq=4 ttl=64 time=0.212 ms
+
+--- 192.168.20.13 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.212/0.253/0.323 ms
+=== OVERLAY FAILOVER TEST COMPLETE ===

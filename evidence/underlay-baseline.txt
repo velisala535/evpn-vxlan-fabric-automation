@@ -1,0 +1,139 @@
+=== BGP UNDERLAY STATUS ===
+=== spine1 ===
+
+IPv4 Unicast Summary:
+BGP router identifier 10.255.2.1, local AS number 65000 VRF default vrf-id 0
+BGP table version 4
+RIB entries 4, using 640 bytes of memory
+Peers 3, using 69 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.200.1.2      4      65101        18        18        4    0    0 00:00:31            1        4 N/A
+10.200.2.2      4      65102        20        19        4    0    0 00:00:31            1        4 N/A
+10.200.3.2      4      65103        16        19        4    0    0 00:00:31            1        4 N/A
+
+Total number of neighbors 3
+=== spine2 ===
+
+IPv4 Unicast Summary:
+BGP router identifier 10.255.2.2, local AS number 65000 VRF default vrf-id 0
+BGP table version 4
+RIB entries 4, using 640 bytes of memory
+Peers 3, using 69 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.200.4.2      4      65101        18        18        4    0    0 00:00:30            1        4 N/A
+10.200.5.2      4      65102        20        22        4    0    0 00:00:30            1        4 N/A
+10.200.6.2      4      65103        16        22        4    0    0 00:00:30            1        4 N/A
+
+Total number of neighbors 3
+=== leaf1 ===
+
+IPv4 Unicast Summary:
+BGP router identifier 10.255.2.11, local AS number 65101 VRF default vrf-id 0
+BGP table version 9
+RIB entries 5, using 800 bytes of memory
+Peers 2, using 46 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.200.1.1      4      65000        18        19        9    0    0 00:00:31            3        5 N/A
+10.200.4.1      4      65000        18        19        9    0    0 00:00:30            3        5 N/A
+
+Total number of neighbors 2
+=== leaf2 ===
+
+IPv4 Unicast Summary:
+BGP router identifier 10.255.2.12, local AS number 65102 VRF default vrf-id 0
+BGP table version 5
+RIB entries 5, using 800 bytes of memory
+Peers 2, using 46 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.200.2.1      4      65000        19        21        5    0    0 00:00:32            3        5 N/A
+10.200.5.1      4      65000        22        21        5    0    0 00:00:31            3        5 N/A
+
+Total number of neighbors 2
+=== leaf3 ===
+
+IPv4 Unicast Summary:
+BGP router identifier 10.255.2.13, local AS number 65103 VRF default vrf-id 0
+BGP table version 5
+RIB entries 5, using 800 bytes of memory
+Peers 2, using 46 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.200.3.1      4      65000        19        17        5    0    0 00:00:32            3        5 N/A
+10.200.6.1      4      65000        22        17        5    0    0 00:00:31            3        5 N/A
+
+Total number of neighbors 2
+=== ECMP FORWARDING TABLE ===
+10.255.2.13 nhid 22 proto bgp metric 20 
+	nexthop via 10.200.1.1 dev eth1 weight 1 
+	nexthop via 10.200.4.1 dev eth2 weight 1 
+=== VTEP LOOPBACK CONNECTIVITY ===
+=== LEAF 1 -> LEAF 2 ===
+PING 10.255.2.12 (10.255.2.12) from 10.255.2.11: 56 data bytes
+64 bytes from 10.255.2.12: seq=0 ttl=63 time=0.590 ms
+64 bytes from 10.255.2.12: seq=1 ttl=63 time=0.137 ms
+64 bytes from 10.255.2.12: seq=2 ttl=63 time=0.129 ms
+64 bytes from 10.255.2.12: seq=3 ttl=63 time=0.110 ms
+64 bytes from 10.255.2.12: seq=4 ttl=63 time=0.125 ms
+
+--- 10.255.2.12 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.110/0.218/0.590 ms
+=== LEAF 1 -> LEAF 3 ===
+PING 10.255.2.13 (10.255.2.13) from 10.255.2.11: 56 data bytes
+64 bytes from 10.255.2.13: seq=0 ttl=63 time=0.575 ms
+64 bytes from 10.255.2.13: seq=1 ttl=63 time=0.133 ms
+64 bytes from 10.255.2.13: seq=2 ttl=63 time=0.146 ms
+64 bytes from 10.255.2.13: seq=3 ttl=63 time=0.181 ms
+64 bytes from 10.255.2.13: seq=4 ttl=63 time=0.109 ms
+
+--- 10.255.2.13 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.109/0.228/0.575 ms
+=== LEAF 2 -> LEAF 1 ===
+PING 10.255.2.11 (10.255.2.11) from 10.255.2.12: 56 data bytes
+64 bytes from 10.255.2.11: seq=0 ttl=63 time=0.388 ms
+64 bytes from 10.255.2.11: seq=1 ttl=63 time=0.143 ms
+64 bytes from 10.255.2.11: seq=2 ttl=63 time=0.138 ms
+64 bytes from 10.255.2.11: seq=3 ttl=63 time=0.126 ms
+64 bytes from 10.255.2.11: seq=4 ttl=63 time=0.371 ms
+
+--- 10.255.2.11 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.126/0.233/0.388 ms
+=== LEAF 2 -> LEAF 3 ===
+PING 10.255.2.13 (10.255.2.13) from 10.255.2.12: 56 data bytes
+64 bytes from 10.255.2.13: seq=0 ttl=63 time=0.401 ms
+64 bytes from 10.255.2.13: seq=1 ttl=63 time=0.309 ms
+64 bytes from 10.255.2.13: seq=2 ttl=63 time=0.140 ms
+64 bytes from 10.255.2.13: seq=3 ttl=63 time=0.087 ms
+64 bytes from 10.255.2.13: seq=4 ttl=63 time=0.135 ms
+
+--- 10.255.2.13 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.087/0.214/0.401 ms
+=== LEAF 3 -> LEAF 1 ===
+PING 10.255.2.11 (10.255.2.11) from 10.255.2.13: 56 data bytes
+64 bytes from 10.255.2.11: seq=0 ttl=63 time=0.336 ms
+64 bytes from 10.255.2.11: seq=1 ttl=63 time=0.168 ms
+64 bytes from 10.255.2.11: seq=2 ttl=63 time=0.136 ms
+64 bytes from 10.255.2.11: seq=3 ttl=63 time=0.223 ms
+64 bytes from 10.255.2.11: seq=4 ttl=63 time=0.135 ms
+
+--- 10.255.2.11 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.135/0.199/0.336 ms
+=== LEAF 3 -> LEAF 2 ===
+PING 10.255.2.12 (10.255.2.12) from 10.255.2.13: 56 data bytes
+64 bytes from 10.255.2.12: seq=0 ttl=63 time=0.203 ms
+64 bytes from 10.255.2.12: seq=1 ttl=63 time=0.130 ms
+64 bytes from 10.255.2.12: seq=2 ttl=63 time=0.141 ms
+64 bytes from 10.255.2.12: seq=3 ttl=63 time=0.129 ms
+64 bytes from 10.255.2.12: seq=4 ttl=63 time=0.152 ms
+
+--- 10.255.2.12 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.129/0.151/0.203 ms
