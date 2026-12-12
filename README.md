@@ -1,5 +1,6 @@
 # EVPN-VXLAN Fabric Automation & Network Assurance
 
+[![EVPN-VXLAN Fabric CI](https://github.com/velisala535/evpn-vxlan-fabric-automation/actions/workflows/evpn-ci.yml/badge.svg)](https://github.com/velisala535/evpn-vxlan-fabric-automation/actions/workflows/evpn-ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.14-blue)
 ![FRR](https://img.shields.io/badge/FRRouting-10.7.1-orange)
 ![EVPN](https://img.shields.io/badge/MP--BGP-EVPN-blue)
